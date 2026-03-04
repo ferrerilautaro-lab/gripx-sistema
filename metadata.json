@@ -1,0 +1,7 @@
+{
+  "name": "GripX Official Store & Logistics febrero 10",
+  "description": "A high-performance, single-page application for wholesale mobile accessories and logistics tracking, featuring a premium dark-mode design and AI assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

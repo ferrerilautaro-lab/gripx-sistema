@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/andreani/:path*",
+            "destination": "https://api.andreani.com/:path*"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
